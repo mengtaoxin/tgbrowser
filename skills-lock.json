@@ -2,7 +2,7 @@
   "version": 2,
   "skills": {
     "cursor-local-best-practices": {
-      "source": "mengtaoxin/agent-kit",
+      "source": "smtsh/agent-kit",
       "commit": "aa8a5fbf3eb12c3d264f4f702609289f43a83b9d",
       "sourceType": "github",
       "skillPath": "skills/cursor-local-best-practices/SKILL.md",
@@ -15,7 +15,7 @@
       "computedHash": "545489140c69bf32e3b57a4eb747645e65c5aed701e8da04389dd0b3c843ddf2"
     },
     "port-and-process-management": {
-      "source": "mengtaoxin/agent-kit",
+      "source": "smtsh/agent-kit",
       "commit": "aa8a5fbf3eb12c3d264f4f702609289f43a83b9d",
       "sourceType": "github",
       "skillPath": "skills/port-and-process-management/SKILL.md",
